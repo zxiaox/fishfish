@@ -1,8 +1,9 @@
 {
-  "next_id": 4,
+  "next_id": 5,
   "apps": [
     {"id": "A001", "slug": "work-motivator", "name": "Work Motivator", "description": "Track a workday, earnings, and monthly hours.", "status": "active"},
     {"id": "A002", "slug": "monty-hall", "name": "Three Doors Problem (Monty Hall Problem)", "description": "Explore probability through experiments and live games.", "status": "active"},
-    {"id": "A003", "slug": "war3-battle-platform", "name": "War3 Battle Platform", "description": "Experimental lobby discovery and relay for Classic Warcraft III.", "status": "active"}
+    {"id": "A003", "slug": "war3-battle-platform", "name": "War3 Battle Platform", "description": "Experimental lobby discovery and relay for Classic Warcraft III.", "status": "active"},
+    {"id": "A004", "slug": "macau", "name": "Macau", "description": "Play fair coin flips with virtual points and explore betting strategies and streak probabilities.", "status": "active"}
   ]
 }

@@ -27,7 +27,7 @@ class CatalogTests(unittest.TestCase):
     def test_existing_apps_have_stable_unique_ids(self):
         registry = catalog.read_registry()
         apps = registry['apps']
-        expected = {'work-motivator':'A001', 'monty-hall':'A002', 'war3-battle-platform':'A003'}
+        expected = {'work-motivator':'A001', 'monty-hall':'A002', 'war3-battle-platform':'A003', 'macau':'A004'}
         self.assertEqual({a['slug']:a['id'] for a in apps if a['slug'] in expected}, expected)
         self.assertEqual(len({a['id'] for a in apps}), len(apps))
         self.assertEqual(len({a['slug'] for a in apps}), len(apps))

@@ -44,7 +44,7 @@ The current UI uses Tkinter; platform-dependent packaging and OS integrations be
 
 ## Application catalog
 
-The local catalog assigns stable IDs to the apps: **A001** Work Motivator, **A002** Three Doors Problem, and **A003** War3 Battle Platform. Existing package slugs and release tags remain unchanged. Run the management page from the repository root:
+The local catalog assigns stable IDs to the apps: **A001** Work Motivator, **A002** Three Doors Problem, **A003** War3 Battle Platform, and **A004** Macau. Existing package slugs and release tags remain unchanged. Run the management page from the repository root:
 
 ```sh
 python management/server.py

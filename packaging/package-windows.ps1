@@ -1,5 +1,5 @@
 param(
-  [Parameter(Mandatory=$true)][ValidateSet('work-motivator','monty-hall','war3-battle-platform')][string]$App,
+  [Parameter(Mandatory=$true)][ValidateSet('work-motivator','monty-hall','war3-battle-platform','macau')][string]$App,
   [Parameter(Mandatory=$true)][string]$Executable,
   [Parameter(Mandatory=$true)][string]$OutputDirectory
 )
